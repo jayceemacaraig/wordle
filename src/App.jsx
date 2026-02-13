@@ -233,7 +233,7 @@ const App = () => {
           {firstRow.map((letter) => (
             <button
               key={letter}
-              className={`px-3 py-3 text-lg font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-10 h-14 flex items-center justify-center ${
+              className={`px-2 py-2 text-md font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-10 h-14 flex items-center justify-center ${
                 guessedLetters[letter] ||
                 "bg-white border-2 border-pink-500 hover:bg-pink-500 hover:text-white"
               }`}
@@ -249,7 +249,7 @@ const App = () => {
           {secondRow.map((letter) => (
             <button
               key={letter}
-              className={`px-3 py-3 text-lg font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-10 h-14 flex items-center justify-center ${
+              className={`px-2 py-2 text-md font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-10 h-14 flex items-center justify-center ${
                 guessedLetters[letter] ||
                 "bg-white border-2 border-pink-500 hover:bg-pink-500 hover:text-white"
               }`}
@@ -264,7 +264,7 @@ const App = () => {
         <div className="flex gap-1 justify-center">
           <button
             key="ENTER"
-            className={`px-4 py-3 text-sm font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-16 h-14 flex items-center justify-center ${
+            className={`px-3 py-2 text-md font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-16 h-14 flex items-center justify-center ${
               guessedLetters["ENTER"] ||
               "bg-green-500 text-white hover:bg-green-600"
             }`}
@@ -277,7 +277,7 @@ const App = () => {
           {thirdRow.slice(1, -1).map((letter) => (
             <button
               key={letter}
-              className={`px-3 py-3 text-lg font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-10 h-14 flex items-center justify-center ${
+              className={`px-2 py-2 text-md font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-10 h-14 flex items-center justify-center ${
                 guessedLetters[letter] ||
                 "bg-white border-2 border-pink-500 hover:bg-pink-500 hover:text-white"
               }`}
@@ -290,7 +290,7 @@ const App = () => {
 
           <button
             key="BACKSPACE"
-            className={`px-4 py-3 text-sm font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-16 h-14 flex items-center justify-center ${
+            className={`px-3 py-2 text-md font-bold rounded-sm cursor-pointer transition-all duration-200 min-w-16 h-14 flex items-center justify-center ${
               guessedLetters["BACKSPACE"] ||
               "bg-red-500 text-white hover:bg-red-600"
             }`}
